@@ -1,0 +1,7 @@
+{
+  "name": "OlyGym",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
